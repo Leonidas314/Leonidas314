@@ -2,7 +2,7 @@
   <a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.demolab.com?font=Instrument+Sans&weight=450&size=28&duration=2500&pause=2000&color=F7F7F7&center=true&width=435&lines=Welcome+to+my+profile.;Bienvenido+a+mi+perfil." alt="Typing SVG" /></a>
 </h1>
 <h2>Name: León Dellafiore</h2>
-<h2>Formation: Advanced Student on Computer Science Analist</h2>
+<h2>Formation:Computer Science Analist</h2>
 <h2>Theorical knowledges:</h2>
 <ul>
   <li>Desing Patterns on POO paradigm</li>
